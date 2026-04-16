@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+ultralytics
+supervision
+opencv-python-headless
+numpy
+httpx
+pydantic
